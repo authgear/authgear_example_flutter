@@ -13,6 +13,8 @@ This repo demonstrates how to add user authentication to a Flutter app using Aut
 
 Clone the repo, update the configuration then run `flutter run` from the project's root directory. 
 
+The project requires Flutter 3.50 or later.
+
 The project needs to be configured with your Authgear client application's **Endpoint** and **Client ID** in order for the authentication flow to work.
 
 To do this, open `lib/constants.dart`, and replace `"<CLIENT_ID>"`, `"<AUTHGEAR_ENDPOINT>"` with with your own Authgear application credentials.
